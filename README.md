@@ -67,7 +67,7 @@ Passionate Machine Learning Engineer with experience in developing and deploying
 
 ## 💡 Fun Fact
 <!-- FUN_FACT_START -->
-> 1,800 cigarettes are smoked per person each year in China.
+> The cruise liner, Queen Elizabeth II, moves only six inches for each gallon of diesel that it burns.
 <!-- FUN_FACT_END -->
 
 
