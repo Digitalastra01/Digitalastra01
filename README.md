@@ -67,7 +67,7 @@ Passionate Machine Learning Engineer with experience in developing and deploying
 
 ## 💡 Fun Fact
 <!-- FUN_FACT_START -->
-> The cruise liner, Queen Elizabeth II, moves only six inches for each gallon of diesel that it burns.
+> More Monopoly money is printed in a year, than real money throughout the world.
 <!-- FUN_FACT_END -->
 
 
