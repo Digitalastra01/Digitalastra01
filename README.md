@@ -67,7 +67,7 @@ Passionate Machine Learning Engineer with experience in developing and deploying
 
 ## 💡 Fun Fact
 <!-- FUN_FACT_START -->
-> More Monopoly money is printed in a year, than real money throughout the world.
+> The mother of Michael Nesmith of "The Monkees" invented whiteout.
 <!-- FUN_FACT_END -->
 
 
