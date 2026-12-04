@@ -67,7 +67,7 @@ Passionate Machine Learning Engineer with experience in developing and deploying
 
 ## 💡 Fun Fact
 <!-- FUN_FACT_START -->
-> The longest recorded flight of a chicken is thirteen seconds.
+> Benjamin Franklin was the fifth in a series of the youngest son of the youngest son.
 <!-- FUN_FACT_END -->
 
 
