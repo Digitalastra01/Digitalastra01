@@ -67,7 +67,7 @@ Passionate Machine Learning Engineer with experience in developing and deploying
 
 ## 💡 Fun Fact
 <!-- FUN_FACT_START -->
-> Koala is Aboriginal for "no drink".
+> John Wilkes Booth’s brother once saved the life of Abraham Lincoln’s son.
 <!-- FUN_FACT_END -->
 
 
