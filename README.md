@@ -67,7 +67,7 @@ Passionate Machine Learning Engineer with experience in developing and deploying
 
 ## 💡 Fun Fact
 <!-- FUN_FACT_START -->
-> John Wilkes Booth’s brother once saved the life of Abraham Lincoln’s son.
+> The house fly hums in the middle octave key of F. 
 <!-- FUN_FACT_END -->
 
 
