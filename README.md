@@ -67,7 +67,7 @@ Passionate Machine Learning Engineer with experience in developing and deploying
 
 ## 💡 Fun Fact
 <!-- FUN_FACT_START -->
-> Caesar salad has nothing to do with any of the Caesars. It was first concocted in a bar in Tijuana, Mexico, in the 1920`s.
+> Hershey`s Kisses are called that because the machine that makes them looks like it`s kissing the conveyor belt.
 <!-- FUN_FACT_END -->
 
 
