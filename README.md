@@ -67,7 +67,7 @@ Passionate Machine Learning Engineer with experience in developing and deploying
 
 ## 💡 Fun Fact
 <!-- FUN_FACT_START -->
-> Hershey`s Kisses are called that because the machine that makes them looks like it`s kissing the conveyor belt.
+> Prince Charles is an avid collecter of toilet seats.
 <!-- FUN_FACT_END -->
 
 
