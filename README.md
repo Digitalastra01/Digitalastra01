@@ -67,7 +67,7 @@ Passionate Machine Learning Engineer with experience in developing and deploying
 
 ## 💡 Fun Fact
 <!-- FUN_FACT_START -->
-> Prince Charles is an avid collecter of toilet seats.
+> The word "dexter" whose meaning refers to the right hand is typed with only the left hand.  
 <!-- FUN_FACT_END -->
 
 
