@@ -67,7 +67,7 @@ Passionate Machine Learning Engineer with experience in developing and deploying
 
 ## 💡 Fun Fact
 <!-- FUN_FACT_START -->
-> Honey is the only food that does not spoil.
+> If Texas were a country, its GNP would be the fifth largest of any country in the world.
 <!-- FUN_FACT_END -->
 
 
