@@ -67,7 +67,7 @@ Passionate Machine Learning Engineer with experience in developing and deploying
 
 ## 💡 Fun Fact
 <!-- FUN_FACT_START -->
-> If Texas were a country, its GNP would be the fifth largest of any country in the world.
+> An average human scalp has 100,000 hairs.
 <!-- FUN_FACT_END -->
 
 
