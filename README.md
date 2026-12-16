@@ -67,7 +67,7 @@ Passionate Machine Learning Engineer with experience in developing and deploying
 
 ## 💡 Fun Fact
 <!-- FUN_FACT_START -->
-> An average human scalp has 100,000 hairs.
+> The word "Checkmate" in chess comes from the Persian phrase "Shah Mat," which means "the king is dead."
 <!-- FUN_FACT_END -->
 
 
