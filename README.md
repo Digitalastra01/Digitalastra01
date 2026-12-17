@@ -67,7 +67,7 @@ Passionate Machine Learning Engineer with experience in developing and deploying
 
 ## 💡 Fun Fact
 <!-- FUN_FACT_START -->
-> The word "Checkmate" in chess comes from the Persian phrase "Shah Mat," which means "the king is dead."
+> The sperm of a mouse is actually longer than the sperm of an elephant.
 <!-- FUN_FACT_END -->
 
 
