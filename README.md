@@ -67,7 +67,7 @@ Passionate Machine Learning Engineer with experience in developing and deploying
 
 ## 💡 Fun Fact
 <!-- FUN_FACT_START -->
-> The sperm of a mouse is actually longer than the sperm of an elephant.
+> Poland is the "stolen car capital of the world".
 <!-- FUN_FACT_END -->
 
 
