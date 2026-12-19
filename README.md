@@ -67,7 +67,7 @@ Passionate Machine Learning Engineer with experience in developing and deploying
 
 ## 💡 Fun Fact
 <!-- FUN_FACT_START -->
-> Poland is the "stolen car capital of the world".
+> A horse can look forward with one eye and back with the other.
 <!-- FUN_FACT_END -->
 
 
