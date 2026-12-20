@@ -67,7 +67,7 @@ Passionate Machine Learning Engineer with experience in developing and deploying
 
 ## 💡 Fun Fact
 <!-- FUN_FACT_START -->
-> A horse can look forward with one eye and back with the other.
+> 55.1% of all US prisoners are in prison for drug offenses.
 <!-- FUN_FACT_END -->
 
 
