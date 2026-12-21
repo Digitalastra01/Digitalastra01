@@ -67,7 +67,7 @@ Passionate Machine Learning Engineer with experience in developing and deploying
 
 ## 💡 Fun Fact
 <!-- FUN_FACT_START -->
-> 55.1% of all US prisoners are in prison for drug offenses.
+> Seattle’s Fremont Bridge rises up and down more than any drawbridge in the world.
 <!-- FUN_FACT_END -->
 
 
