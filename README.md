@@ -67,7 +67,7 @@ Passionate Machine Learning Engineer with experience in developing and deploying
 
 ## 💡 Fun Fact
 <!-- FUN_FACT_START -->
-> Seattle’s Fremont Bridge rises up and down more than any drawbridge in the world.
+> Denver, Colorado lays claim to the invention of the cheeseburger.
 <!-- FUN_FACT_END -->
 
 
