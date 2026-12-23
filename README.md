@@ -67,7 +67,7 @@ Passionate Machine Learning Engineer with experience in developing and deploying
 
 ## 💡 Fun Fact
 <!-- FUN_FACT_START -->
-> Denver, Colorado lays claim to the invention of the cheeseburger.
+> California consumes more bottled water than any other product.
 <!-- FUN_FACT_END -->
 
 
