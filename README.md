@@ -67,7 +67,7 @@ Passionate Machine Learning Engineer with experience in developing and deploying
 
 ## 💡 Fun Fact
 <!-- FUN_FACT_START -->
-> California consumes more bottled water than any other product.
+> Until 1994, world maps and globes sold in Albania only had Albania on them.
 <!-- FUN_FACT_END -->
 
 
