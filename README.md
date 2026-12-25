@@ -67,7 +67,7 @@ Passionate Machine Learning Engineer with experience in developing and deploying
 
 ## 💡 Fun Fact
 <!-- FUN_FACT_START -->
-> Until 1994, world maps and globes sold in Albania only had Albania on them.
+> When sharks take a bite, their eyes roll back and their teeth jut out.
 <!-- FUN_FACT_END -->
 
 
