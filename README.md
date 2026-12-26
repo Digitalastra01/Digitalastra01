@@ -67,7 +67,7 @@ Passionate Machine Learning Engineer with experience in developing and deploying
 
 ## 💡 Fun Fact
 <!-- FUN_FACT_START -->
-> When sharks take a bite, their eyes roll back and their teeth jut out.
+> An American urologist bought Napoleon’s penis for $40,000.
 <!-- FUN_FACT_END -->
 
 
