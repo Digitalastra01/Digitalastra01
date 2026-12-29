@@ -67,7 +67,7 @@ Passionate Machine Learning Engineer with experience in developing and deploying
 
 ## 💡 Fun Fact
 <!-- FUN_FACT_START -->
-> The word "dexter" whose meaning refers to the right hand is typed with only the left hand.  
+> Einstein couldn`t speak fluently until after his ninth birthday. His parents thought he was mentally retarded.
 <!-- FUN_FACT_END -->
 
 
