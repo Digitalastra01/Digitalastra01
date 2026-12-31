@@ -67,7 +67,7 @@ Passionate Machine Learning Engineer with experience in developing and deploying
 
 ## 💡 Fun Fact
 <!-- FUN_FACT_START -->
-> Dr. Seuss pronounced his name “soyce”.
+> The pop you hear when you crack your knuckles is actually a bubble of gas burning.
 <!-- FUN_FACT_END -->
 
 
