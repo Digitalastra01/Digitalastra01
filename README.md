@@ -67,7 +67,7 @@ Passionate Machine Learning Engineer with experience in developing and deploying
 
 ## 💡 Fun Fact
 <!-- FUN_FACT_START -->
-> The pop you hear when you crack your knuckles is actually a bubble of gas burning.
+> The average human brain has about 100 billion nerve cells.
 <!-- FUN_FACT_END -->
 
 
