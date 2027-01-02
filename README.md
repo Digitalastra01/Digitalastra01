@@ -67,7 +67,7 @@ Passionate Machine Learning Engineer with experience in developing and deploying
 
 ## 💡 Fun Fact
 <!-- FUN_FACT_START -->
-> The average human brain has about 100 billion nerve cells.
+> Between 2 and 3 jockeys are killed each year in horse racing.
 <!-- FUN_FACT_END -->
 
 
